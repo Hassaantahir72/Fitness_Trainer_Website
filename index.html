@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple fitness trainer website with sections and a contact form using HTML.">
+    <title>Fitness Trainer Website</title>
+</head>
+
+<body>
+    <header>
+        <h1>Professional Fitness Trainer</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Meet Your Fitness Trainer</h2>
+            <p>Start your fitness journey with a certified and experienced trainer dedicated to helping you achieve your
+                health and body goals.</p>
+            <figure>
+                <img src="1.jpg" alt="Fitness Trainer" width="200">
+            </figure>
+        </section>
+        <section>
+            <h2>About the Trainer</h2>
+            <p>I am a certified fitness trainer with experience in strength training, fat loss programs, and
+                personalized workout plans. My goal is to help clients stay motivated, build confidence, and live a
+                healthier life.</p>
+            <figure>
+                <img src="2.jpg" alt="" width="250">
+                <figcaption>Your Fitness Trainer</figcaption>
+            </figure>
+        </section>
+        <section>
+            <h2>Contact the Trainer</h2>
+            <p>Fill out the form below to book a session or ask any questions. I will get back to you as soon as
+                possible.</p>
+            <form action="backend.php" method="post">
+                <div>
+                    <label for="FullName">Your Full Name</label>
+                    <input type="text" id="FullName" name="FullName" placeholder="Enter your full name" required>
+                </div>
+                <div>
+                    <label for="email">Your Email Address</label>
+                    <input type="email" name="email" id="email" placeholder="Enter your email address">
+                </div>
+                <div>
+                    <label for="phoneNumber">Your Phone Number</label>
+                    <input type="tel" name="phoneNumber" id="phoneNumber" placeholder="Enter your phone number"
+                        required>
+                </div>
+                <div>
+                    <label>Your Gender</label>
+                    <input type="radio" name="gender" id="male" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" name="gender" id="female" value="female">
+                    <label for="female">Female</label>
+                </div>
+                <div>
+                    <label for="FitnessGoal">Select Your Fitness Goal</label>
+                    <select name="FitnessGoal" id="FitnessGoal" required>
+                        <option value="LoseWeight">Lose Weight</option>
+                        <option value="BuildMuscle">Build Muscle</option>
+                        <option value="IncreaseStrength">Increase Strength</option>
+                        <option value="GainWeight">Gain Weight</option>
+                        <option value="FatLoss">Fat Loss</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="Message">Your Message</label>
+                    <textarea name="Message" id="Message" cols="40" rows="12" placeholder="Enter your message here"
+                        required></textarea>
+                </div>
+                <div>
+                    <input type="checkbox" name="agree" id="agree" value="Yes" required>
+                    <label for="agree">Agree To Terms And Conditions</label>
+                </div>
+                <div>
+                    <button type="submit">Submit Now</button>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <h3>Social Media Links</h3>
+        <ul>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Linkedin</a></li>
+        </ul>
+        <p>&copy;2025 Fitness Trainer. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
